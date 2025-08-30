@@ -2,13 +2,14 @@
 
 **COMPANY**: CODTECH IT SOLUTIONS
 
-**NAME**: Prajyot Prakash Deshpande
+**NAME**: Shivam singh
 
-**INTERN ID**: CT08JIT
+**INTERN ID**: CT04DZ2310
 
-**DOMAIN**: FULL STACK WEB DEVELOPMENT
+**DOMAIN**: Mern Stack Web Development
 
-**BATCH DURATION**: JANUARY 5th,2025 to FEBRUARY 5th, 2025
+**BATCH DURATION**: from August 2nd, 2025 to September 2nd, 2025.
+
 
 **MENTOR NAME** : NEELA SANTHOSH KUMAR
 
